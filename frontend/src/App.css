@@ -1,0 +1,147 @@
+/* Background with gradient */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+}
+
+/* App container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.5);
+  max-width: 450px;
+  width: 90%;
+  backdrop-filter: blur(12px);
+  animation: fadeIn 1s ease;
+}
+
+/* Title */
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #ffcc70, #ff8177);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Search section */
+.search-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+input,
+select {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+}
+
+button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 94, 98, 0.6);
+}
+
+
+.weather-card {
+  padding: 25px;
+  border-radius: 15px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  animation: fadeUp 1s ease;
+}
+
+.weather-card p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+
+.hot {
+  border-left: 5px solid #ff5722;
+  background: rgba(255, 87, 34, 0.2);
+  animation: glowHot 2s infinite;
+}
+
+
+.cold {
+  border-left: 5px solid #2196f3;
+  background: rgba(33, 150, 243, 0.2);
+  animation: glowCold 2s infinite;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glowHot {
+  0% {
+    box-shadow: 0 0 10px rgba(255, 87, 34, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 87, 34, 0.9);
+  }
+  100% {
+    box-shadow: 0 0 10px rgba(255, 87, 34, 0.4);
+  }
+}
+
+@keyframes glowCold {
+  0% {
+    box-shadow: 0 0 10px rgba(33, 150, 243, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(33, 150, 243, 0.9);
+  }
+  100% {
+    box-shadow: 0 0 10px rgba(33, 150, 243, 0.4);
+  }
+}
